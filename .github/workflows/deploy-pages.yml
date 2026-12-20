@@ -1,0 +1,46 @@
+name: Publish to gh-pages
+
+on:
+  push:
+    branches: ["main"]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: "publish-gh-pages"
+  cancel-in-progress: false
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout main
+        uses: actions/checkout@v4
+
+      - name: Build _site with decoded binary assets
+        run: |
+          rm -rf _site
+          mkdir -p _site/assets _site/prelaunch/media
+          for f in index.html robots.txt sitemap.xml favicon.svg CNAME .nojekyll; do
+            [ -f "$f" ] && cp "$f" _site/
+          done
+          cp -r prelaunch/* _site/prelaunch/ 2>/dev/null || true
+          find _site -name '*.b64' -delete
+          [ -f favicon.ico.b64 ] && base64 -d favicon.ico.b64 > _site/favicon.ico
+          [ -f assets/apbc-logo.png.b64 ] && base64 -d assets/apbc-logo.png.b64 > _site/assets/apbc-logo.png
+          [ -f assets/bcehs-logo.png.b64 ] && base64 -d assets/bcehs-logo.png.b64 > _site/assets/bcehs-logo.png
+          [ -f prelaunch/media/crest.png.b64 ] && base64 -d prelaunch/media/crest.png.b64 > _site/prelaunch/media/crest.png
+          ls -la _site _site/assets _site/prelaunch/media
+
+      - name: Push _site to gh-pages branch
+        run: |
+          cd _site
+          git init -b gh-pages
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git commit -m "Deploy GitHub Pages site from ${{ github.sha }}"
+          git remote add origin "https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/${{ github.repository }}.git"
+          git push --force origin gh-pages

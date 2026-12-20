@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="blood_iron">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ReTechForge | The bench</title>
+  <meta name="description" content="Keep your hardware. Make it earn. Keep the computer you already have. Repair it and use it.">
+  <meta name="theme-color" content="#0B0B0C">
+  <link rel="canonical" href="https://retechforge.com/">
+  <meta property="og:title" content="ReTechForge | The bench">
+  <meta property="og:description" content="Keep your hardware. Make it earn. Keep the computer you already have. Repair it and use it.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://retechforge.com/">
+  <meta property="og:site_name" content="ReTechForge">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="ReTechForge | The bench">
+  <meta name="twitter:description" content="Keep your hardware. Make it earn. Keep the computer you already have. Repair it and use it.">
+  <link rel="icon" href="./prelaunch/media/crest.png">
+  <link rel="icon" href="./favicon.ico">
+  <link rel="icon" type="image/svg+xml" href="./favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&family=Inter:wght@400;600;700&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./prelaunch/kortx.css?v=5">
+  <script>window.TC_THEME_HOLD = true;</script>
+  <script src="./prelaunch/theme-core.js"></script>
+</head>
+<body data-gate="nx-prelaunch-2026" data-default-theme="blood_iron" data-site-name="ReTechForge" data-site-host="retechforge.com">
+  <div id="boot" class="boot">
+    <div class="term" role="dialog" aria-labelledby="boot-title">
+      <p id="boot-title" class="term-kicker">KoRTos</p>
+      <pre id="boot-log" aria-live="polite"></pre>
+      <button type="button" class="btn btn-primary" id="boot-enter">Enter</button>
+    </div>
+  </div>
+  <noscript><style>#boot{display:none}</style></noscript>
+  <canvas id="matrixCanvas"></canvas>
+  <div class="scanlines"></div>
+  <div class="orb orb-1"></div>
+  <div class="orb orb-2"></div>
+  <nav id="mainNav">
+    <a class="logo" href="#about"><img src="./prelaunch/media/crest.png" alt="" width="42" height="42"> ReTechForge</a>
+    <div class="nav-links">
+      <a href="#about">This site</a>
+      <a href="#together">The project</a>
+      <a href="#signup" class="nav-portal-btn">Reserve a place</a>
+      <label class="theme-pick">Theme <select id="theme-pick" aria-label="Theme"></select></label>
+    </div>
+  </nav>
+  <main>
+    <div class="hero" id="about">
+      <div class="hero-content">
+        <div class="hero-badge"><span class="badge-dot"></span> retechforge.com</div>
+        <h1 id="arrival-title">Keep your hardware. Make it earn.</h1>
+        <p>Keep the computer you already have. Repair it and use it. The parts record is on the bench.</p>
+        <div class="direct-answer">
+          <h2>DIY on the machine you already have.</h2>
+          <p class="answer-lead">Bring a board, a case, and a power supply, or start from the computer already in the house. The bench is the deeper tool for wipe records, parts, and builds. This page is where you show up and say what you are making.</p>
+          <ul class="answer-facts"><li>Old tech. Real independence.</li>
+<li>Launch date to be determined.</li></ul>
+        </div>
+        <div class="build-banner">Launch date to be determined.</div>
+        <div class="clock" role="timer" aria-live="polite">
+          <div class="cell"><b id="c-days">--</b><span>DAYS</span></div>
+          <div class="cell"><b id="c-hours">--</b><span>HOURS</span></div>
+          <div class="cell"><b id="c-mins">--</b><span>MINUTES</span></div>
+          <div class="cell"><b id="c-secs">--</b><span>SECONDS</span></div>
+        </div>
+        <p id="clock-note" class="legal-note">Launch date to be determined. You can reserve a place now.</p>
+        <div class="btn-group">
+          <a class="btn btn-primary" href="#signup">Reserve a place</a>
+          <a class="btn btn-ghost" href="mailto:support@kortx.ca">Email support</a>
+        </div>
+      </div>
+    </div>
+    <section class="section-dark" id="together">
+      <div class="section-inner">
+        <div class="section-header">
+          <h2 class="section-title">Keep it. Repair it. Record it.</h2>
+          <p class="section-sub">CompUsable is where you send the tech.</p>
+        </div>
+        <div class="apps-grid">
+<article class="app-card"><h3 class="app-title">Keep it</h3><p class="app-desc">The hardware stays in the house.</p></article>
+<article class="app-card"><h3 class="app-title">Repair it</h3><p class="app-desc">Use the board, case, and power supply you already have.</p></article>
+<article class="app-card"><h3 class="app-title">Record it</h3><p class="app-desc">Staff log parts and check-ins on the bench.</p></article>
+<article class="app-card"><h3 class="app-title">CompUsable</h3><p class="app-desc">Send the tech. We make it usable.</p></article>
+        </div>
+      </div>
+    </section>
+    <section class="section" id="signup">
+      <div class="section-inner">
+        <div class="section-header">
+          <h2 class="section-title">Reserve a place</h2>
+          <p class="section-sub">Choose what you want to hear about.</p>
+        </div>
+        <form id="signup-form" class="signup-form" action="/prelaunch/register.php" method="post">
+          <p>Free, or name a price from one Canadian dollar and pay with PayPal. A completed payment reserves the paid features of what you checked, for as long as we offer them.</p>
+          <div class="choices">
+            <label class="choice"><input type="radio" name="intent" value="free" checked> <strong>Free</strong><br>Your name, your email, and the projects you choose.</label>
+            <label class="choice"><input type="radio" name="intent" value="paid"> <strong>Reserve paid features</strong><br>Name your price. PayPal takes the payment.</label>
+          </div>
+          <label class="field" id="amount-field"><span>Your price in Canadian dollars</span><input id="amount" name="amount" type="number" inputmode="decimal" min="1" step="0.01" placeholder="25.00"></label>
+          <label class="field"><span>Name</span><input name="name" type="text" autocomplete="name" required maxlength="120"></label>
+          <label class="field"><span>Email</span><input name="email" type="email" autocomplete="email" required maxlength="180"></label>
+          <label class="field"><span>Phone, if you want a call</span><input name="phone" type="tel" autocomplete="tel" maxlength="40"></label>
+
+        <fieldset class="checks">
+          <legend>Hardware</legend>
+          <label><input type="checkbox" name="products[]" value="compuseful"> CompUseful</label>
+          <label><input type="checkbox" name="products[]" value="retechforge"> ReTechForge. Keep your hardware. Make it earn.</label>
+          <label><input type="checkbox" name="products[]" value="compusable"> CompUsable. Send the tech. We make it usable.</label>
+        </fieldset>
+        <fieldset class="checks">
+          <legend>Systems</legend>
+          <label><input type="checkbox" name="products[]" value="kortos"> KoRTos. One sovereign roof for computing and AI that stays yours.</label>
+          <label><input type="checkbox" name="products[]" value="windblows"> WindBlows</label>
+        </fieldset>
+        <fieldset class="checks">
+          <legend>The table</legend>
+          <label><input type="checkbox" name="products[]" value="kortx"> KoRTx. Digital sovereignty. Absolute control.</label>
+          <label><input type="checkbox" name="products[]" value="drt"> Digital Round Table. One table. Boundless sovereign intelligence.</label>
+          <label><input type="checkbox" name="products[]" value="social"> DRT.social</label>
+        </fieldset>
+        <fieldset class="checks">
+          <legend>Tools</legend>
+          <label><input type="checkbox" name="products[]" value="advocate"> Digital Advocate</label>
+          <label><input type="checkbox" name="products[]" value="dollars"> Digital Dollars</label>
+          <label><input type="checkbox" name="products[]" value="emh"> EMH</label>
+          <label><input type="checkbox" name="products[]" value="sixvivid"> SixVivid</label>
+          <label><input type="checkbox" name="products[]" value="games"> Games</label>
+          <label><input type="checkbox" name="products[]" value="wiki"> Wiki</label>
+          <label><input type="checkbox" name="products[]" value="export"> Export</label>
+          <label><input type="checkbox" name="products[]" value="sponsor"> Sponsor</label>
+        </fieldset>
+        <fieldset class="checks">
+          <legend>Workshop names</legend>
+          <label><input type="checkbox" name="products[]" value="gatekeeper"> Gatekeeper</label>
+          <label><input type="checkbox" name="products[]" value="lady"> Lady of the Lake</label>
+          <label><input type="checkbox" name="products[]" value="kort-code"> KoRT-Code</label>
+          <label><input type="checkbox" name="products[]" value="q"> Q</label>
+        </fieldset>
+
+          <fieldset class="checks">
+            <legend>If you want to do more than sign up</legend>
+            <label><input type="checkbox" name="involve[]" value="involved"> I want to help</label>
+            <label><input type="checkbox" name="involve[]" value="collaborate"> I want to work with you</label>
+            <label><input type="checkbox" name="involve[]" value="other"> Something else</label>
+          </fieldset>
+          <label class="field"><span>What should we know?</span><textarea name="feedback" maxlength="4000"></textarea></label>
+          <label class="field"><span>How you want to help</span><textarea name="involve_note" maxlength="4000"></textarea></label>
+          <p class="hp"><label>Leave this blank <input name="nx_hp" type="text" tabindex="-1" autocomplete="off"></label></p>
+          <p class="legal-note">We store this signup so we can answer you. PayPal handles the payment on PayPal's site. Read <a href="./prelaunch/privacy.html">what this form keeps</a>.</p>
+          <p id="form-error" class="error" role="alert"></p>
+          <button class="btn btn-primary" type="submit" id="submit-seat">Reserve my place</button>
+          <div id="paypal-slot"></div>
+        </form>
+      </div>
+    </section>
+  </main>
+  <footer>
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <img src="./prelaunch/media/crest.png" alt="" width="64" height="64">
+        <p class="footer-tagline">ReTechForge · retechforge.com</p>
+      </div>
+      <div class="footer-links">
+        <div class="footer-col">
+          <span class="footer-col-title">Sites</span>
+<a href="https://kortx.ca/?view=prelaunch">KoRTx</a>
+<a href="https://drt.onl/?view=prelaunch">Digital Round Table</a>
+<a href="https://drt.social/?view=prelaunch">DRT.social</a>
+<a href="https://retechforge.com/?view=prelaunch" aria-current="page">ReTechForge</a>
+<a href="https://compusable.com/?view=prelaunch">CompUsable</a>
+<a href="https://compuseful.com/?view=prelaunch">CompUseful</a>
+        </div>
+        <div class="footer-col">
+          <span class="footer-col-title">Contact</span>
+          <a href="mailto:support@kortx.ca">Email support</a>
+          <a href="./prelaunch/privacy.html">Privacy</a>
+          <a href="#signup">Reserve a place</a>
+        </div>
+      </div>
+    </div>
+    <p class="footer-copy">Knights of the Round Table. Payments on this page are PayPal, in Canadian dollars. Call 911 for police, fire, or an ambulance.</p>
+  </footer>
+  <script src="./prelaunch/products.js"></script>
+  <script src="./prelaunch/prelaunch.js?v=5"></script>
+  <script src="./prelaunch/kortx-rain.js?v=5"></script>
+</body>
+</html>

@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Seat saved · KoRT prelaunch</title>
+  <link rel="icon" href="./prelaunch/media/crest.png">
+  <link rel="icon" href="./favicon.ico">
+  <link rel="icon" type="image/svg+xml" href="./favicon.svg">
+  <link rel="stylesheet" href="./prelaunch/kortx.css">
+  <meta name="robots" content="noindex">
+</head>
+<body>
+  <main class="shell">
+    <p class="kicker">KoRT · PRELAUNCH</p>
+    <h1>Signup saved</h1>
+    <p id="ref-line">Your signup is saved.</p>
+    <p>A free signup holds your name and the projects you ticked. It does not reserve paid features.</p>
+    <p>A paid reservation counts when PayPal completes the payment. The reference on this page is the same reference sent to PayPal. Quote it if you email support.</p>
+    <p><a class="btn" href="/">Return to this site</a></p>
+  </main>
+  <script>
+    var ref = new URLSearchParams(location.search).get("ref");
+    if (ref) {
+      document.getElementById("ref-line").textContent = "Reference " + ref + ". Keep it.";
+    }
+  </script>
+</body>
+</html>
